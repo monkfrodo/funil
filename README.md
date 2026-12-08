@@ -28,3 +28,6 @@ Acesse em `http://localhost:8000`
 ## Deploy
 
 O projeto é deployado automaticamente na Vercel quando há push para `main`.
+
+## 2026-12-07: desativado
+O site antigo (aula de R$ 47) saiu do ar a pedido de Kevin. Todo o tráfego vai para https://aula.integros.org (repo monkfrodo/aula-integros). O site antigo está intacto no ramo `arquivo-2026-12-07`; para reativar, restaurar os arquivos desse ramo em `main`.
